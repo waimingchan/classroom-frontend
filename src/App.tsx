@@ -27,6 +27,7 @@ import SubjectsList from '@/pages/subjects/list';
 import SubjectsCreate from '@/pages/subjects/create';
 import {Home, BookOpen} from 'lucide-react';
 
+
 function App() {
   return (
     <BrowserRouter>
